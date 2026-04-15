@@ -1,0 +1,30 @@
+{
+  "task_id": "t_2466caf6c163",
+  "audio_url": "/static/audio/2026/04/09/t_2466caf6c163__49000005.wav",
+  "local_audio_path": "/home/zx/codexProject/vocal_analysis-Valentin/outputs/host_mvp/audio/2026/04/09/t_2466caf6c163/t_2466caf6c163__49000005.wav",
+  "voice_part": "sopran",
+  "submitted_at": "2026-04-09T07:21:00.238542+00:00",
+  "payload": {
+    "host_id": "host_local_mvp",
+    "lease_id": "lease_5ad50d2bf2",
+    "model_version": "m1-mock-local",
+    "scores": {
+      "vibrato": 5,
+      "throat": 2,
+      "position": 1,
+      "open": 1,
+      "clean": 3,
+      "resonate": 1,
+      "unify": 4,
+      "falsetto": 6,
+      "chest": 6,
+      "nasal": 6
+    },
+    "latency_ms": 305,
+    "trace_id": "trace_410fe636ac02"
+  },
+  "response": {
+    "ok": true,
+    "status": "SCORED"
+  }
+}

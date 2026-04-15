@@ -1,0 +1,32 @@
+{
+  "task_id": "t_146bd0b12a47",
+  "audio_url": "/static/audio/2026/04/09/t_146bd0b12a47__4910.wav",
+  "local_audio_path": "/home/zx/codexProject/vocal_analysis-Valentin/outputs/host_mvp/audio/2026/04/09/t_146bd0b12a47/t_146bd0b12a47__4910.wav",
+  "voice_part": "sopran",
+  "resolved_voice_part": "sopran",
+  "checkpoint_path": "/home/zx/codexProject/vocal_analysis-Valentin/policy_model/Sopran/policy_model.pth",
+  "submitted_at": "2026-04-09T13:20:44.620534+00:00",
+  "payload": {
+    "host_id": "host_local_mvp",
+    "lease_id": "lease_2a66363ef6",
+    "model_version": "policy-campplus-dpo:sopran:Sopran",
+    "scores": {
+      "vibrato": 1,
+      "throat": 5,
+      "position": 5,
+      "open": 5,
+      "clean": 1,
+      "resonate": 1,
+      "unify": 5,
+      "falsetto": 5,
+      "chest": 5,
+      "nasal": 1
+    },
+    "latency_ms": 2540,
+    "trace_id": "trace_3e7fab74001b"
+  },
+  "response": {
+    "ok": true,
+    "status": "SCORED"
+  }
+}

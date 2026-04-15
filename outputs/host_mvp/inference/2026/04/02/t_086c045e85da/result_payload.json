@@ -1,0 +1,29 @@
+{
+  "task_id": "t_086c045e85da",
+  "audio_url": "/static/audio/t_086c045e85da_record_1775105913797_44100_24bit.wav",
+  "local_audio_path": "E:\\工作\\Code\\vocal-rl\\vocal_analysis-Valentin\\outputs\\host_mvp\\audio\\2026\\04\\02\\t_086c045e85da\\t_086c045e85da_record_1775105913797_44100_24bit.wav",
+  "submitted_at": "2026-04-02T04:58:38.693800+00:00",
+  "payload": {
+    "host_id": "host_local_mvp",
+    "lease_id": "lease_0de93f235c",
+    "model_version": "m1-mock-local",
+    "scores": {
+      "vibrato": 3,
+      "throat": 3,
+      "position": 3,
+      "open": 4,
+      "clean": 4,
+      "resonate": 3,
+      "unify": 3,
+      "falsetto": 2,
+      "chest": 3,
+      "nasal": 2
+    },
+    "latency_ms": 203,
+    "trace_id": "trace_79c0a3490140"
+  },
+  "response": {
+    "ok": true,
+    "status": "SCORED"
+  }
+}

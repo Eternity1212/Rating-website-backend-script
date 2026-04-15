@@ -1,0 +1,50 @@
+{
+  "feedback_id": "fb_9c1ac10d149e",
+  "task_id": "t_4882b2eabae2",
+  "audio_url": "/static/audio/2026/04/09/t_4882b2eabae2__49000007.wav",
+  "local_audio_path": "/home/zx/codexProject/vocal_analysis-Valentin/outputs/feedback/audio_cache/2026/04/09/feedback_fb_9c1ac10d149e/t_4882b2eabae2__49000007.wav",
+  "original_scores": {
+    "vibrato": 3,
+    "throat": 4,
+    "position": 5,
+    "open": 1,
+    "clean": 2,
+    "resonate": 3,
+    "unify": 4,
+    "falsetto": 5,
+    "chest": 1,
+    "nasal": 2
+  },
+  "corrected_scores": {
+    "vibrato": 3,
+    "throat": 4,
+    "position": 5,
+    "open": 2,
+    "clean": 2,
+    "resonate": 3,
+    "unify": 3,
+    "falsetto": 5,
+    "chest": 2,
+    "nasal": 2
+  },
+  "delta": {
+    "vibrato": 0,
+    "throat": 0,
+    "position": 0,
+    "open": 1,
+    "clean": 0,
+    "resonate": 0,
+    "unify": -1,
+    "falsetto": 0,
+    "chest": 1,
+    "nasal": 0
+  },
+  "created_at": "2026-04-09T12:55:17.599080Z",
+  "pulled_at": "2026-04-09T12:55:17.847013+00:00",
+  "acked": true,
+  "train_job_id": "train_6614fd6f3e",
+  "ack_response": {
+    "ok": true,
+    "status": "TRAIN_QUEUED"
+  }
+}
